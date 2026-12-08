@@ -75,16 +75,10 @@ https://video.twimg.com/amplify_video/2016892660049727492/vid/avc1/720x960/NNfQK
 https://video.twimg.com/amplify_video/2016902616727638016/vid/avc1/592x1280/kSY4VVUsXvtiaZVc.mp4
 https://video.twimg.com/amplify_video/2004765120082432000/vid/avc1/720x1280/sW2eD7OlVUOBpbXS.mp4
 https://video.twimg.com/amplify_video/2019061779096281088/vid/avc1/720x1280/L9n7Fz3dYCjrxygM.mp4
-https://video.twimg.com/amplify_video/2021628308044255233/vid/avc1/720x1280/I7UQEaPLjEiocrhN.mp4
 https://video.twimg.com/amplify_video/2015756812994355200/vid/avc1/540x960/pQ5-BXsj0P0tNxc1.mp4
-https://video.twimg.com/amplify_video/2022396709683499008/vid/avc1/544x960/pJhpcErrbDWVun5j.mp4
-https://video.twimg.com/amplify_video/2023380451461869568/vid/avc1/980x720/EKQ4vc2gwJj2au4p.mp4
-https://video.twimg.com/amplify_video/2023948564859416578/vid/avc1/720x1280/VAfiRNeoLVNXmmJ9.mp4
 https://video.twimg.com/amplify_video/2019034211676819456/vid/avc1/720x1280/DNoY_wGW1osFKAl4.mp4
 https://video.twimg.com/tweet_video/HAeBC8OXMAAKDF2.mp4
-https://video.twimg.com/amplify_video/2020663881551761408/vid/avc1/1280x720/D3sm-r9UziyA6mel.mp4
 https://video.twimg.com/amplify_video/2019830424286162945/vid/avc1/720x1280/-EAthQ_8_GYYRAoe.mp4
-https://video.twimg.com/amplify_video/2019873329788907520/vid/avc1/720x1280/dN_F328VDqt-jcgP.mp4
 https://video.twimg.com/amplify_video/2025451736270540800/vid/avc1/1920x1080/4P6uN0lHcAZ1HDVC.mp4
 https://video.twimg.com/amplify_video/2025451248678580225/vid/avc1/1920x1080/6I1QhFPzbl1RXgXz.mp4
 https://video.twimg.com/ext_tw_video/2057717788412940288/pu/vid/avc1/1280x720/ew5S6JTf4F-HjvXM.mp4?tag=12
@@ -99,3 +93,4 @@ https://video.twimg.com/amplify_video/2088461266650296320/vid/avc1/720x1280/mXq2
 https://video.twimg.com/amplify_video/2011301139820789760/vid/avc1/720x1280/COeb5p6ilVJp9q6u.mp4
 https://video.twimg.com/amplify_video/2011268778584367104/vid/avc1/720x1280/IbEsncjceaMHKow_.mp4
 https://video.twimg.com/amplify_video/2096949382646222848/vid/avc1/720x1280/rqBMXraYLQIRoj7R.mp4
+https://video.twimg.com/ext_tw_video/2028909805306560513/pu/vid/avc1/1080x1258/UJmm1Prs3pwsuERp.mp4
