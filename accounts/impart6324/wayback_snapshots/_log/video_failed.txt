@@ -70,7 +70,6 @@ https://video.twimg.com/amplify_video/2015756813011197952/vid/avc1/540x960/HLfJh
 https://video.twimg.com/ext_tw_video/2007890494710521856/pu/vid/avc1/590x1280/nRRwZYuCjzwEoIdV.mp4?tag=12
 https://video.twimg.com/amplify_video/2016752781923930113/vid/avc1/592x1280/3cJA2uyzBjldGEG5.mp4
 https://video.twimg.com/amplify_video/2016145130559025152/vid/avc1/720x1280/nU4NHmVgTuWHxxn_.mp4?tag=14
-https://video.twimg.com/amplify_video/2016488906347384833/vid/avc1/720x1280/xFUh-FhFhTx5jK2-.mp4
 https://video.twimg.com/amplify_video/2016892660049727492/vid/avc1/720x960/NNfQKOoLJ06pY0Py.mp4
 https://video.twimg.com/amplify_video/2016902616727638016/vid/avc1/592x1280/kSY4VVUsXvtiaZVc.mp4
 https://video.twimg.com/amplify_video/2004765120082432000/vid/avc1/720x1280/sW2eD7OlVUOBpbXS.mp4
@@ -94,3 +93,4 @@ https://video.twimg.com/amplify_video/2011301139820789760/vid/avc1/720x1280/COeb
 https://video.twimg.com/amplify_video/2011268778584367104/vid/avc1/720x1280/IbEsncjceaMHKow_.mp4
 https://video.twimg.com/amplify_video/2096949382646222848/vid/avc1/720x1280/rqBMXraYLQIRoj7R.mp4
 https://video.twimg.com/ext_tw_video/2028909805306560513/pu/vid/avc1/1080x1258/UJmm1Prs3pwsuERp.mp4
+https://video.twimg.com/ext_tw_video/2028909785308147712/pu/vid/avc1/1080x1258/ixm5TRVoR-JVzBOX.mp4
